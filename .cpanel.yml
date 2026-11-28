@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/mard6142/public_html/campuscart/
+    - /bin/rsync -av --exclude='.git' --exclude='.cpanel.yml' --exclude='README.md' --exclude='config.php' --exclude='uploads' ./ $DEPLOYPATH
