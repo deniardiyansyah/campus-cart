@@ -629,3 +629,72 @@ body {
 .cc-footer a:hover {
     color: var(--cc-on-surface);
 }
+
+/* ===== Auth ===== */
+body.cc-auth-body {
+    padding-top: 0;
+}
+
+.cc-auth-aside {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background: linear-gradient(145deg, var(--cc-primary) 0%, var(--cc-primary-container) 55%, var(--cc-secondary-container) 135%);
+}
+
+.cc-auth-aside::after {
+    content: '';
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    right: -120px;
+    bottom: -120px;
+}
+
+.cc-auth-feature {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+}
+
+.cc-auth-feature .material-symbols-outlined {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 6px;
+    flex-shrink: 0;
+}
+
+.cc-auth-card {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* ===== Form ===== */
+.form-label {
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.5rem;
+    border-color: var(--cc-outline-variant);
+    padding: 0.625rem 0.875rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--cc-primary);
+    box-shadow: 0 0 0 0.2rem rgba(0, 104, 91, 0.15);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #00685b;
+    --bs-btn-border-color: #00685b;
+    --bs-btn-hover-bg: #00685b;
+    --bs-btn-hover-border-color: #00685b;
+    --bs-btn-active-bg: #00574c;
+    --bs-btn-active-border-color: #00574c;
+}

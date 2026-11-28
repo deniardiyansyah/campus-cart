@@ -30,3 +30,20 @@ $(function () {
     showToast('Berhasil ditambahkan!', name + ' masuk ke keranjang.');
   });
 });
+
+$(function () {
+  // Kirim token CSRF otomatis di setiap request AJAX
+  var token = $('meta[name="csrf-token"]').attr('content');
+  if (token) {
+    $.ajaxSetup({ headers: { 'X-CSRF-TOKEN': token } });
+  }
+
+  // Tampilkan/sembunyikan kata sandi
+  $(document).on('click', '.toggle-password', function () {
+    var $input = $(this).siblings('input');
+    var show = $input.attr('type') === 'password';
+    $input.attr('type', show ? 'text' : 'password');
+    $(this).find('.material-symbols-outlined').text(show ? 'visibility_off' : 'visibility');
+  });
+});
+

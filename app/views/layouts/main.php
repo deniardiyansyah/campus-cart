@@ -15,7 +15,7 @@
 </head>
 
 <body>
-
+    <?php require APP_PATH . '/views/partials/navbar.php'; ?>
     <main><?= $content ?></main>
 
 
