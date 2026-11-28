@@ -1,0 +1,23 @@
+# File rahasia / konfigurasi server
+.env
+.env.*
+!.env.example
+config.php
+
+# Upload dari pengguna
+uploads/
+public/uploads/
+
+# Dependency (hapus baris vendor kalau kamu pakai composer dan tidak install di server)
+/vendor/
+/node_modules/
+
+# Log dan file sementara
+*.log
+/tmp/
+
+# File sistem dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
