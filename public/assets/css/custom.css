@@ -20,6 +20,14 @@
     --cc-inverse-surface: #2d3133;
     --cc-inverse-on-surface: #eff1f3;
 
+    /* tambahan untuk beranda */
+    --cc-primary-dark: #00574c;
+    --cc-primary-soft: #e0f2f1;
+    --cc-accent: #ff9800;
+    --cc-accent-dark: #e68900;
+    --cc-text: #1f2937;
+    --cc-border: #e5e7eb;
+
     --bs-primary: #00685b;
     --bs-primary-rgb: 0, 104, 91;
     --bs-body-bg: #f8f9fb;
@@ -160,6 +168,15 @@ body {
     --bs-btn-disabled-border-color: #a53c00;
 }
 
+.btn-outline-primary {
+    --bs-btn-color: #00685b;
+    --bs-btn-border-color: #00685b;
+    --bs-btn-hover-bg: #00685b;
+    --bs-btn-hover-border-color: #00685b;
+    --bs-btn-active-bg: #00574c;
+    --bs-btn-active-border-color: #00574c;
+}
+
 .btn-cc-outline {
     color: var(--cc-primary);
     border: 1px solid rgba(0, 104, 91, 0.3);
@@ -172,6 +189,47 @@ body {
     background: var(--cc-primary);
     color: #fff;
     border-color: var(--cc-primary);
+}
+
+.btn-cc-primary {
+    background: var(--cc-primary);
+    border-color: var(--cc-primary);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-cc-primary:hover {
+    background: var(--cc-primary-dark);
+    border-color: var(--cc-primary-dark);
+    color: #fff;
+}
+
+.btn-cc-accent {
+    background: var(--cc-accent);
+    border-color: var(--cc-accent);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-cc-accent:hover {
+    background: var(--cc-accent-dark);
+    border-color: var(--cc-accent-dark);
+    color: #fff;
+}
+
+.cc-link {
+    color: var(--cc-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cc-link:hover {
+    text-decoration: underline;
+}
+
+.cc-section-title {
+    font-weight: 700;
+    color: var(--cc-text);
 }
 
 /* ===== Navbar ===== */
@@ -256,6 +314,7 @@ body {
     color: var(--cc-on-surface);
 }
 
+/* badge keranjang di navbar */
 .cc-badge {
     position: absolute;
     top: 2px;
@@ -283,79 +342,114 @@ body {
     justify-content: center;
 }
 
-/* ===== Hero ===== */
+/* ===== Hero (beranda) ===== */
 .cc-hero {
     position: relative;
     padding: 4rem 0;
-    background:
-        linear-gradient(135deg, rgba(0, 104, 91, 0.10), transparent 50%, rgba(165, 60, 0, 0.15)),
-        var(--cc-surface-low);
+    background: linear-gradient(135deg, var(--cc-primary-soft) 0%, #ffffff 70%);
     overflow: hidden;
-}
-
-.cc-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.25rem;
-    padding: 0.25rem 0.75rem;
-    border-radius: 999px;
-    background: var(--cc-primary-container);
-    color: var(--cc-on-primary-container);
-    font-size: 12px;
-    font-weight: 500;
-}
-
-.cc-hero-visual {
-    position: relative;
-    aspect-ratio: 1 / 1;
-    border-radius: 12px;
-    overflow: hidden;
-    background: linear-gradient(135deg, var(--cc-primary-container), var(--cc-primary) 55%, var(--cc-secondary-container));
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: rgba(255, 255, 255, 0.9);
-}
-
-.cc-hero-visual .material-symbols-outlined {
-    font-size: 120px;
-}
-
-.cc-float-card {
-    position: absolute;
-    left: 1rem;
-    bottom: -1.5rem;
-    background: #fff;
-    border-radius: 12px;
-    padding: 1rem;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    max-width: 20rem;
-}
-
-.cc-float-icon {
-    width: 48px;
-    height: 48px;
-    border-radius: 8px;
-    flex-shrink: 0;
-    background: var(--cc-primary-container);
-    color: var(--cc-on-primary-container);
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 @media (min-width: 992px) {
     .cc-hero {
-        padding: 6rem 0;
+        padding: 5rem 0;
     }
+}
 
-    .cc-float-card {
-        left: -1.5rem;
-    }
+.cc-hero-badge {
+    display: inline-block;
+    background: #fff;
+    color: var(--cc-primary);
+    border: 1px solid var(--cc-primary-soft);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.cc-hero-title {
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--cc-text);
+    margin-bottom: 1rem;
+}
+
+.cc-hero-title span {
+    color: var(--cc-primary);
+}
+
+.cc-hero-text {
+    color: #4b5563;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    max-width: 520px;
+}
+
+.cc-stats strong {
+    display: block;
+    font-size: 1.4rem;
+    color: var(--cc-primary);
+}
+
+.cc-stats span {
+    font-size: .85rem;
+    color: #6b7280;
+}
+
+.cc-hero-stage {
+    position: relative;
+    min-height: 340px;
+}
+
+.cc-hero-card {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .1);
+}
+
+.cc-hero-card i {
+    font-size: 1.6rem;
+    color: var(--cc-primary);
+    background: var(--cc-primary-soft);
+    border-radius: 12px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cc-hero-card strong {
+    display: block;
+    font-size: .95rem;
+    color: var(--cc-text);
+}
+
+.cc-hero-card small {
+    color: var(--cc-accent-dark);
+    font-weight: 700;
+}
+
+.cc-hero-card-1 {
+    top: 10px;
+    left: 5%;
+}
+
+.cc-hero-card-2 {
+    top: 140px;
+    right: 5%;
+}
+
+.cc-hero-card-3 {
+    bottom: 10px;
+    left: 15%;
 }
 
 /* ===== Section ===== */
@@ -363,7 +457,7 @@ body {
     padding: 2.5rem 0;
 }
 
-/* ===== Kategori ===== */
+/* ===== Kategori (desain lama) ===== */
 .cc-cat {
     display: flex;
     flex-direction: column;
@@ -404,7 +498,44 @@ body {
     background: var(--cc-on-primary-container);
 }
 
-/* ===== Kartu produk ===== */
+/* ===== Kategori (beranda) ===== */
+.cc-cat-card {
+    display: block;
+    text-align: center;
+    background: #fff;
+    border: 1px solid var(--cc-border);
+    border-radius: 16px;
+    padding: 20px 10px;
+    text-decoration: none;
+    color: var(--cc-text);
+    transition: all .2s;
+}
+
+.cc-cat-card:hover {
+    border-color: var(--cc-primary);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 104, 91, .12);
+}
+
+.cc-cat-ico {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 10px;
+    border-radius: 14px;
+    background: var(--cc-primary-soft);
+    color: var(--cc-primary);
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cc-cat-name {
+    font-weight: 600;
+    font-size: .95rem;
+}
+
+/* ===== Kartu produk (desain lama) ===== */
 .cc-card {
     display: flex;
     flex-direction: column;
@@ -474,7 +605,174 @@ body {
     flex-grow: 1;
 }
 
-/* ===== Thrift ===== */
+/* ===== Kartu produk (beranda) ===== */
+.cc-product-card {
+    display: block;
+    background: #fff;
+    border: 1px solid var(--cc-border);
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--cc-text);
+    height: 100%;
+    transition: all .2s;
+}
+
+.cc-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .1);
+}
+
+.cc-product-img {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, #e0f2f1, #fff3e0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: #9ca3af;
+}
+
+.cc-chip {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #fff;
+    color: #6b7280;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: .75rem;
+    font-weight: 600;
+}
+
+.cc-chip-new {
+    background: var(--cc-accent);
+    color: #fff;
+}
+
+.cc-product-body {
+    padding: 14px;
+}
+
+.cc-product-name {
+    font-size: .95rem;
+    font-weight: 600;
+    margin: 0 0 6px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.6em;
+}
+
+.cc-product-price {
+    color: var(--cc-primary);
+    font-weight: 800;
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+/* ===== Cara kerja ===== */
+.cc-how {
+    background: #f9fafb;
+}
+
+.cc-step {
+    background: #fff;
+    border: 1px solid var(--cc-border);
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+    height: 100%;
+}
+
+.cc-step h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 12px 0 8px;
+}
+
+.cc-step p {
+    color: #6b7280;
+    margin: 0;
+}
+
+.cc-step-num {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: var(--cc-primary);
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== CTA ===== */
+.cc-cta {
+    background: linear-gradient(135deg, var(--cc-primary), var(--cc-primary-dark));
+    color: #fff;
+    border-radius: 20px;
+    padding: 36px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cc-cta h2 {
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+.cc-cta .btn-light {
+    color: var(--cc-primary);
+    font-weight: 700;
+}
+
+/* ===== Pill, kartu melayang, thrift (desain lama, dipertahankan) ===== */
+.cc-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: var(--cc-primary-container);
+    color: var(--cc-on-primary-container);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.cc-float-card {
+    position: absolute;
+    left: 1rem;
+    bottom: -1.5rem;
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 20rem;
+}
+
+.cc-float-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    background: var(--cc-primary-container);
+    color: var(--cc-on-primary-container);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .cc-thrift {
     display: flex;
     align-items: center;
@@ -688,13 +986,4 @@ body.cc-auth-body {
 .form-select:focus {
     border-color: var(--cc-primary);
     box-shadow: 0 0 0 0.2rem rgba(0, 104, 91, 0.15);
-}
-
-.btn-outline-primary {
-    --bs-btn-color: #00685b;
-    --bs-btn-border-color: #00685b;
-    --bs-btn-hover-bg: #00685b;
-    --bs-btn-hover-border-color: #00685b;
-    --bs-btn-active-bg: #00574c;
-    --bs-btn-active-border-color: #00574c;
 }
