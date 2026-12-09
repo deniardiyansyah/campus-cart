@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/mard6142/public_html/campuscart/
+    - /bin/cp -R app public routes $DEPLOYPATH
