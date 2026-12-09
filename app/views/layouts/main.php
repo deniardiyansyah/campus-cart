@@ -15,8 +15,10 @@
 </head>
 
 <body>
-
+    <?php require APP_PATH . '/views/partials/navbar.php'; ?>
+    
     <main><?= $content ?></main>
+    <?php require APP_PATH . '/views/partials/footer.php'; ?>
 
 
     <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-container"></div>
