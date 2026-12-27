@@ -62,6 +62,7 @@ $authUser = Auth::user();
                         </li>
                     </ul>
                 </div>
+
             <?php else: ?>
                 <a href="<?= base_url('login') ?>" class="btn btn-outline-primary btn-sm px-3">Masuk</a>
                 <a href="<?= base_url('register') ?>" class="btn btn-primary btn-sm px-3 d-none d-sm-inline-flex">Daftar</a>
