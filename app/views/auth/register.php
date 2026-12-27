@@ -1,3 +1,4 @@
+<?= var_dump("OK"); ?>
 <h1 class="cc-h2 mb-1">Buat akun</h1>
 <p class="text-cc-muted mb-4">Daftar sebagai siswa untuk belanja dan menjual barang bekas.</p>
 

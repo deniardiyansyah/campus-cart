@@ -152,9 +152,10 @@ class AuthController extends Controller
         $this->view('auth/login', ['title' => 'Masuk', 'errors' => $errors, 'old' => $old], 'auth');
     }
 
-    private function renderRegister(array $errors, array $old): void
+   private function renderRegister(array $errors, array $old): void
     {
-        $this->view('auth/register', [
+
+        $this->view('auth/login', [
             'title'   => 'Daftar',
             'errors'  => $errors,
             'old'     => $old,

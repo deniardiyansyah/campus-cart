@@ -24,7 +24,7 @@ $produk = [
     <div class="container">
         <div class="row align-items-center g-4">
             <div class="col-lg-6">
-                <span class="cc-badge mb-3">Marketplace Komunitas Sekolah</span>
+                <span class="cc-hero-badge mb-3">Marketplace Komunitas Sekolah</span>
                 <h1 class="cc-hero-title">Jual beli antar siswa, <span>aman dan mudah</span></h1>
                 <p class="cc-hero-text">
                     Temukan buku, seragam, alat tulis, dan kebutuhan sekolah lainnya
@@ -113,38 +113,50 @@ $produk = [
     </div>
     
 <section>
-    <section class="cc-how py-5">
+    
+<section class="cc-how py-5">
     <div class="container">
         <div class="text-center mb-4">
             <h2 class="cc-section-title mb-1">Cara Kerja CampusCart</h2>
-            <p class="text-muted">Tiga langkah mudah untuk mulai</p>
+            <p class="text-muted">Empat langkah mudah untuk bertransaksi</p>
         </div>
+
         <div class="row g-4">
-            <div class="col-md-4">
+            <div class="col-6 col-md-3">
                 <div class="cc-step">
                     <div class="cc-step-num">1</div>
                     <h3>Daftar</h3>
                     <p>Buat akun dengan data siswa agar komunitas tetap terpercaya.</p>
                 </div>
             </div>
-            <div class="col-md-4">
+
+            <div class="col-6 col-md-3">
                 <div class="cc-step">
                     <div class="cc-step-num">2</div>
-                    <h3>Cari atau Jual</h3>
-                    <p>Temukan barang yang dibutuhkan, atau unggah barangmu sendiri.</p>
+                    <h3>Cari Produk</h3>
+                    <p>Temukan barang yang kamu butuhkan dari siswa lain di sekolah.</p>
                 </div>
             </div>
-            <div class="col-md-4">
+
+            <div class="col-6 col-md-3">
                 <div class="cc-step">
                     <div class="cc-step-num">3</div>
-                    <h3>Bertemu di Sekolah</h3>
-                    <p>Sepakati transaksi dan serah terima langsung di lingkungan sekolah.</p>
+                    <h3>Bayar ke CampusCart</h3>
+                    <p>Lakukan pembayaran melalui CampusCart untuk melanjutkan transaksi.</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="cc-step">
+                    <div class="cc-step-num">4</div>
+                    <h3>Bertemu Seller</h3>
+                    <p>Temui seller secara langsung di sekolah untuk mengambil barang pesananmu.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<section class="py-5">
+
     <div class="container">
         <div class="cc-cta">
             <div>
